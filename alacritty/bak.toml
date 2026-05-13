@@ -1,0 +1,54 @@
+[general]
+import = ["../alacritty/themes/tkn.toml"]
+
+[terminal.shell]
+program = "/usr/bin/zsh"
+
+[env]
+TERM = "alacritty"
+LANG = "en_US.ISO-8859-1"
+LC_CTYPE = "en_US.ISO-8859-1"
+
+[font]
+size = 16
+
+# # [font.bold]
+# # style = "Bold"
+#
+# # to install the themes
+# # mkdir -p ~/.config/alacritty/themes
+# # git clone https://github.com/alacritty/alacritty-theme ~/.config/alacritty/themes
+#
+# # Default colors
+# # [colors.primary]
+# # background = '#161616' #'#b9c9bb'# Cod Gray Rose Pine #1d1d1d
+#
+# [font.normal]
+# family = "Iosevka Semibold Extended"
+# style = "Regular"
+#
+# [font.bold]
+# family = "Iosevka Extended"
+# style = "Bold"
+# # family = "Iosevka Semibold Extended"
+# # style = "Bold"
+#
+# [font.italic]
+# family = "Iosevka SmBd Ex Obl"
+# style = "Regular"
+
+[cursor.style]
+shape = "Block"
+
+[font.offset]
+x = 0
+y = 0
+
+[window]
+opacity = 1
+decorations = "none"
+blur = false
+
+[window.padding]
+x = 4
+y = 4

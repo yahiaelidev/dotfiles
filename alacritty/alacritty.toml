@@ -1,0 +1,64 @@
+[general]
+# import = ["../alacritty/themes/catppuccin-mocha.toml"]
+
+[terminal.shell]
+program = "/usr/bin/zsh"
+
+[env]
+TERM="xterm-256color"
+LANG="en_US.UTF-8"
+LC_CTYPE="en_US.UTF-8"
+
+[font]
+size = 20
+
+# [font.bold]
+# style = "Bold"
+
+# to install the themes
+# mkdir -p ~/.config/alacritty/themes
+# git clone https://github.com/alacritty/alacritty-theme ~/.config/alacritty/themes
+
+# Default colors
+[colors.primary]
+# background = '#0f0f00' #'#b9c9bb'# Cod Gray Rose Pine #1d1d1d
+# background = '#152326' # thorn
+# background = '#000f1f' #'#b9c9bb'# Cod Gray Rose Pine #1d1d1d
+# background = '#b9c9bb' #'#b9c9bb'# Cod Gray Rose Pine #1d1d1d
+
+[font.normal]
+family = "Iosevka Medium"
+# family = "Jetbrains Mono"
+style = "Medium"
+
+[font.bold]
+family = "Iosevka Medium"
+# family = "Jetbrains Mono"
+style = "Medium"
+
+[font.italic]
+# family = "Jetbrains Mono"
+family = "Iosevka Medium Oblique"
+# family = "Iosevka Oblique"
+style = "italic"
+
+[font.bold_italic]
+family = "Iosevka SemiBold Oblique"
+# family = "Cascadia Mono NF"
+
+[cursor.style]
+shape = "Block"
+
+[font.offset]
+x = 0
+y = -1
+
+[window]
+startup_mode = "maximized"
+opacity = 1
+decorations = "none"
+blur = false
+
+[window.padding]
+x = 5
+y = 1

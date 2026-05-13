@@ -1,0 +1,31 @@
+[global]
+origin = top-right
+offset = 10x10
+gap_size = 2
+font = Hasklug Nerd Font Propo Black 10
+frame_width = 2
+
+icon_position = left
+max_icon_size = 32
+icon_path = /usr/share/icons/ePapirus-Dark/16x16/status/:/usr/share/icons/ePapirus-Dark/16x16/devices/:/usr/share/icons/ePapirus-Dark/16x16/apps/
+enable_recursive_icon_lookup = true
+
+frame_color = "#89b4fa"
+separator_color = frame
+highlight = "#89b4fa"
+
+[urgency_low]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+timeout = 3
+
+[urgency_normal]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+timeout = 5
+
+[urgency_critical]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+frame_color = "#fab387"
+timeout = 5
